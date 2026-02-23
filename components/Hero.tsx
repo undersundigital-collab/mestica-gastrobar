@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
           <div className="absolute -top-10 -right-10 w-full h-full border-2 border-primary/20 rounded-2xl group-hover:translate-x-4 group-hover:-translate-y-4 transition-transform duration-700"></div>
           <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] bg-evergreen/10">
             <img
-              src="udon_shrimps_small.png"
+              src="udon_shrimps_small.webp"
               alt="Mestiça Dish"
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
             />

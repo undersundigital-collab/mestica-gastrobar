@@ -27,24 +27,24 @@ export const SIGNATURE_DISHES = [
     id: 1,
     title: "Caril de Camarão",
     description: "Camarões suculentos em caril aromático, leite de coco e especiarias orientais.",
-    image: "caril_camarao_small.png"
+    image: "caril_camarao_small.webp"
   },
   {
     id: 2,
     title: "Beef Imperial",
     description: "Corte nobre de novilho grelhado, acompanhado de vegetais sazonais e molho artesanal.",
-    image: "beef_imperial_small.png"
+    image: "beef_imperial_small.webp"
   },
   {
     id: 3,
     title: "Yakitori de Novilho",
     description: "Espetadas de novilho caramelizadas em molho yakitori, sésamo e cebolinho.",
-    image: "yakitori_novilho_small.png"
+    image: "yakitori_novilho_small.webp"
   },
   {
     id: 4,
     title: "Donburi de Legumes",
     description: "Arroz gohan com legumes frescos salteados, tofu sedoso e molho soja.",
-    image: "donburi_legumes_small.png"
+    image: "donburi_legumes_small.webp"
   }
 ];
